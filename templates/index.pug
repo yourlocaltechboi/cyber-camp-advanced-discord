@@ -1,0 +1,25 @@
+html
+    head
+        title Minecraft Server Admin
+    body
+        h1 Minecraft Server Admin
+        table
+            thead 
+                tr
+                    th Whitelisted Players
+                    th Banned Players
+                    th Operators
+            tbody
+                tr
+                    td
+                        ul
+                            each player in whitelist
+                                li= `${player.name} (UUID: ${player.uuid})`
+                    td
+                        ul
+                            each player in banned
+                                li= `${player.name} (UUID: ${player.uuid})`
+                    td
+                        ul
+                            each player in operators
+                                li= `${player.name} (UUID: ${player.uuid})`
